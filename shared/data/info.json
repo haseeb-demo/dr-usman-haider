@@ -1,0 +1,229 @@
+{
+  "longitude": 73.0486237,
+  "input_id": "1fb29e24-c04e-4eef-accf-5ee2da625595",
+  "link": "https://www.google.com/maps/place/Dr+Usman+Haider/data=!4m7!3m6!1s0x38dfbf0441cbf6bd:0x1501052b6e2582de!8m2!3d33.6985097!4d73.0486237!16s%2Fg%2F11rs2v6ssz!19sChIJvfbLQQS_3zgR3oIlbisFARU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "1513496633862882014",
+  "title": "Dr Usman Haider",
+  "categories": [
+    "Dermatologist"
+  ],
+  "category": "Dermatologist",
+  "address": "2nd floor, Dr Usman Haider, CarePlus hospital, G-8 Markaz G 8 Markaz G-8, Islamabad, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "5–9 PM"
+    ],
+    "Monday": [
+      "5–9 PM"
+    ],
+    "Saturday": [
+      "5–9 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "5–9 PM"
+    ],
+    "Tuesday": [
+      "5–9 PM"
+    ],
+    "Wednesday": [
+      "5–9 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 333 4575012",
+  "plus_code": "M2XX+CC Islamabad, Pakistan",
+  "review_count": 57,
+  "review_rating": 4.8,
+  "reviews_per_rating": {
+    "1": 3,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 53
+  },
+  "latitude": 33.698509699999995,
+  "longtitude": 73.0486237,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0GM5B8HBLLN0TiYPqV57R6WLMzLeGbPE47ko_d08s1WeinE4mTk8HObi9-qvOsxW9LS4SVmPFIa0sc5WUOSD20z7BKSezxi7llCeK8A-rgpwpKNow27rUwu4QOGeTnUIJpciaZA=w408-h544-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x38dfbf0441cbf6bd:0x1501052b6e2582de",
+  "street_view_url": "",
+  "place_id": "ChIJvfbLQQS_3zgR3oIlbisFARU",
+  "images": [],
+  "reservations": null,
+  "order_online": [
+    {
+      "link": "https://oladoc.com/pakistan/islamabad/dr/general-physician/usman-haider-physician/575506",
+      "source": "oladoc.com"
+    }
+  ],
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "104383139561524035935",
+    "name": "Dr Usman Haider (Owner)",
+    "link": "https://www.google.com/maps/contrib/104383139561524035935"
+  },
+  "complete_address": {
+    "borough": "G-8 Markaz G 8 Markaz G-8",
+    "street": "2nd floor, CarePlus hospital",
+    "city": "Islamabad",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible restroom",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible seating",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Iqra Mehmood",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW5pduBGyXMvOMMwBElegM8Dk-bVGwNnyN_igSLhtttWZrLWjY8=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "⭐⭐⭐⭐⭐\n\nDr. Usman Haider is truly an exceptional dermatologist and an even better human being. From the very first visit, he made me feel comfortable and welcomed, just like a member of the family. His kindness, humility, and the way he treats his patients are truly remarkable.\n\nI am 100% satisfied with my treatment and the results have exceeded my expectations. He takes the time to listen, explains everything in detail, and genuinely cares about his patients’ well-being. His professionalism, expertise, and dedication are second to none.\n\nIn my opinion, I have never come across a better skin specialist in Islamabad. If you are looking for a dermatologist who combines outstanding medical knowledge with genuine compassion, I wholeheartedly recommend Dr. Usman Haider.",
+      "Images": null,
+      "When": "4 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkNFRuQXlNbDk2WDBORlJYZDRhVTFxWTJ3M2ExRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103873452395182683178/reviews?hl=en-US",
+      "posted_at_unix_micros": 1785430201192059,
+      "updated_at_unix_micros": 1785430201192059,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "⭐⭐⭐⭐⭐\n\nDr. Usman Haider is truly an exceptional dermatologist and an even better human being. From the very first visit, he made me feel comfortable and welcomed, just like a member of the family. His kindness, humility, and the way he treats his patients are truly remarkable.\n\nI am 100% satisfied with my treatment and the results have exceeded my expectations. He takes the time to listen, explains everything in detail, and genuinely cares about his patients’ well-being. His professionalism, expertise, and dedication are second to none.\n\nIn my opinion, I have never come across a better skin specialist in Islamabad. If you are looking for a dermatologist who combines outstanding medical knowledge with genuine compassion, I wholeheartedly recommend Dr. Usman Haider.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for sharing your valuable experience ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1785438083000000,
+      "reply_updated_at_unix_micros": 1785438083000000,
+      "published_at": "2026-07-30T16:50:01.192059Z"
+    },
+    {
+      "Name": "Adnan Khaliq",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjU8OnuHo4eMftnGrXPdJrIbEiowhXS7aKcCVnsMSW9NpWN-o2AHDQ=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Dr Usman is an amazing dermatologist , takes his time, doesn't rush, listens to you, and only prescribes what's absolutely needed! If you have a skin issue then Dr Usman is the guy!",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SWFVGUkVkazVaZHpOT1RFaEZXWFkxYzNsQ1kxRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105461995061139568144/reviews?hl=en-US",
+      "posted_at_unix_micros": 1794137767513683,
+      "updated_at_unix_micros": 1794138075001005,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Dr Usman is an amazing dermatologist , takes his time, doesn't rush, listens to you, and only prescribes what's absolutely needed! If you have a skin issue then Dr Usman is the guy!",
+      "text_translated": "",
+      "reply_text_original": "Thank you sir for your valuable experience ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1794213129000000,
+      "reply_updated_at_unix_micros": 1794213129000000,
+      "published_at": "2026-11-08T11:36:07.513683Z"
+    },
+    {
+      "Name": "Muhammad Ali Raza",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLloiPAEU3Q_qr5hjFBWwRIoD_m8Qaux8ciRHOmnH4Yyl0zVg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I usually don't post reviews, but I had to this time.\nI visited Dr. Usman last week.\n\nTo start with, Dr. Usman is such a kind and warm person; he makes you feel right at home. I honestly felt like I had met a long-lost friend. He listens with genuine compassion and patience.\n\nNow, about his diagnosis: based on my symptoms, Dr. Google had convinced me I had some notorious disease. But Dr. Usman calmly reassured me, and with precise evaluation, diagnosed a condition that was nothing to worry about.\n\nHe is a thorough professional in every sense.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVE1qVjBaRGRQWnpBNVFXcGZZV0ZXT0hNM1ZVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103250302405048595953/reviews?hl=en-US",
+      "posted_at_unix_micros": 1753197669466249,
+      "updated_at_unix_micros": 1753197669466249,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I usually don't post reviews, but I had to this time.\nI visited Dr. Usman last week.\n\nTo start with, Dr. Usman is such a kind and warm person; he makes you feel right at home. I honestly felt like I had met a long-lost friend. He listens with genuine compassion and patience.\n\nNow, about his diagnosis: based on my symptoms, Dr. Google had convinced me I had some notorious disease. But Dr. Usman calmly reassured me, and with precise evaluation, diagnosed a condition that was nothing to worry about.\n\nHe is a thorough professional in every sense.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your valuable experience 🙏🏽",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1753275064000000,
+      "reply_updated_at_unix_micros": 1753275064000000,
+      "published_at": "2025-07-22T15:21:09.466249Z"
+    },
+    {
+      "Name": "Sameera Ehtisham",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJJAQtkOt3h5ylqljh4Bvx_5jrduEfQjlEOer5eWDCEf_iwYA=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "The doctor himself is a good person but Such a bad service , I visited there with my 9 months old and he was crying bcz of fever and their staff member started disrespecting us and stared us so bad I was trying to console my child and he told us to shut up bcz all the doctors are being disturbed they charge a heavy amount for checkup and cannot maintain a sitting area .The sitting area was so small and the doctor was also a naive person he didn’t handled the situation he just was staying away from the situation and was making faces. I hope that annoying person faces the consequences Ameen.He constantly kept staring it was like harassment.",
+      "Images": null,
+      "When": "8 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSVU5sOWZNRVV6T1Y5a00zSTViazFaZDJ4RlFXYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/100817587225892671192/reviews?hl=en-US",
+      "posted_at_unix_micros": 1774620074727238,
+      "updated_at_unix_micros": 1774620074727238,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "The doctor himself is a good person but Such a bad service , I visited there with my 9 months old and he was crying bcz of fever and their staff member started disrespecting us and stared us so bad I was trying to console my child and he told us to shut up bcz all the doctors are being disturbed they charge a heavy amount for checkup and cannot maintain a sitting area .The sitting area was so small and the doctor was also a naive person he didn’t handled the situation he just was staying away from the situation and was making faces. I hope that annoying person faces the consequences Ameen.He constantly kept staring it was like harassment.",
+      "text_translated": "",
+      "published_at": "2026-03-27T14:01:14.727238Z"
+    },
+    {
+      "Name": "Atta Ullah",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIvKucF1H1ZZV72BJorNYE5GJ3hILK8ze76PXHQINmq2dqQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Dr. Usman Haider is truly dedicated to his patients. He took the time to understand my skin issues and tailored a treatment that was effective and easy to follow. I highly recommend him to anyone seeking top-notch dermatological care",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChZDSUhNMG9nS0VJTDUyTG1OeGZQVmRREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/118168574059231045661/reviews?hl=en-US",
+      "posted_at_unix_micros": 1749217499497142,
+      "updated_at_unix_micros": 1749217499497142,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Dr. Usman Haider is truly dedicated to his patients. He took the time to understand my skin issues and tailored a treatment that was effective and easy to follow. I highly recommend him to anyone seeking top-notch dermatological care",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your valuable experience ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1749235582000000,
+      "reply_updated_at_unix_micros": 1749235582000000,
+      "published_at": "2025-06-06T13:44:59.497142Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}

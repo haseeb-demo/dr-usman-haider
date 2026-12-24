@@ -1,0 +1,138 @@
+name: Build and Deploy Demo
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build Demo
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      # Clone DEMO_BASE (private GitLab repo) using credentials.
+      - name: Clone DEMO_BASE
+        env:
+          DEMO_BASE_REPO: "gitlab.com/cxo/nuxt-base-site"
+          DEMO_BASE_USERNAME: ${{ secrets.DEMO_BASE_USERNAME }}
+          DEMO_BASE_TOKEN: ${{ secrets.DEMO_BASE_TOKEN }}
+        run: |
+          set -euo pipefail
+          echo "::add-mask::${DEMO_BASE_TOKEN}"
+          git clone \
+            --depth 1 \
+            --branch main \
+            "https://${DEMO_BASE_USERNAME}:${DEMO_BASE_TOKEN}@${DEMO_BASE_REPO}.git" \
+            demo-base
+
+      # Checkout the current DEMO_REPO.
+      - name: Checkout DEMO_REPO
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: demo-repo
+
+      - name: Setup ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            echo "Installing ffmpeg"
+            SUDO=""
+            [ "$(id -u)" -ne 0 ] && SUDO="sudo"
+            export DEBIAN_FRONTEND=noninteractive
+            $SUDO apt-get update -qq
+            $SUDO apt-get install -y -qq --no-install-recommends ffmpeg \
+              || { echo "Error: failed to install ffmpeg"; exit 1; }
+          fi
+          ffmpeg -version | head -n 1
+
+      # Copy DEMO_BASE contents into the workspace root (without its .git,
+      # which would contain the clone credentials).
+      - name: Setup project root
+        shell: bash
+        run: |
+          set -euo pipefail
+          rsync -a --exclude='.git' demo-base/ ./
+          rm -rf demo-base
+
+      # Merge DEMO_REPO into the base. DEMO_REPO files always win: they are
+      # copied over the base, and nothing from the base is allowed to replace them.
+      - name: Merge DEMO_REPO
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          test -s demo-repo/shared/data/info.json \
+            || { echo "Error: demo-repo/shared/data/info.json missing or empty"; exit 1; }
+
+          # Generated pages (and anything else the demo repo has under app/)
+          mkdir -p app
+          rsync -a demo-repo/app/ app/
+
+          # Lead data: overrides the base's info.json
+          mkdir -p shared/data
+          rsync -a demo-repo/shared/ shared/
+
+          # Verify the demo-repo versions are what ended up in the workspace.
+          # A dry-run checksum rsync lists any file that would still change.
+          for dir in app shared; do
+            pending="$(rsync -rcn --itemize-changes "demo-repo/$dir/" "$dir/")"
+            if [ -n "$pending" ]; then
+              echo "Error: demo-repo/$dir files were not applied:"
+              echo "$pending"
+              exit 1
+            fi
+          done
+
+          rm -rf demo-repo
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --no-frozen-lockfile
+
+      - name: Generate Nuxt site
+        env:
+          NUXT_PUBLIC_IS_DEMO: true
+          NUXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io
+          NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
+        run: pnpm generate
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .output/public
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
